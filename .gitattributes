@@ -1,0 +1,3 @@
+*.pt binary
+*.task binary
+*.py text eol=lf

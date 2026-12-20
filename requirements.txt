@@ -1,0 +1,14 @@
+# Core driver monitoring and demo dashboard
+opencv-python
+mediapipe
+numpy
+scipy
+pygame
+streamlit
+pandas
+python-dotenv
+requests
+ultralytics
+
+# Optional Twilio integration in legacy modules_sos_manager.py:
+# twilio

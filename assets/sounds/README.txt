@@ -1,0 +1,1 @@
+Optional WAV files can be stored here. Current Windows alarm uses winsound.
